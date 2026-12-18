@@ -2,6 +2,8 @@
 
 Entry for the Amazon ML Challenge 2026. The task is to match every clean business record (Source 1) to its noisy duplicates in two other sources (Sources 2 and 3), across the US, India and France. The metric is macro F0.5 per Source-1 entity, so precision counts more than recall, and an empty prediction for a business with no matches counts as correct.
 
+**Result:** macro F0.5 0.9889 (precision 0.9985, recall 0.970) on a locked holdout never used for fitting or threshold tuning, and 0.983 on the competition leaderboard, from TF-IDF blocking, a two-pass LightGBM matcher and a fine-tuned cross-encoder stack (details in [Results](#results)).
+
 ## Approach
 
 Every S2/S3 record belongs to at most one S1 business, so the problem is solved record by record as an assignment: each record either picks its single best S1 or none.
