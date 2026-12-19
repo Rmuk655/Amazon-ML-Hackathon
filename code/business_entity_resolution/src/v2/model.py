@@ -9,7 +9,6 @@ import numpy as np
 import pandas as pd
 
 from . import common as C
-from .common import log
 
 import os
 PRUNE_KEEP = int(os.environ.get("BER_PRUNE_KEEP", "6"))          # S1 candidates kept per record after pruning

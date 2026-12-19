@@ -1,7 +1,6 @@
 """Analysis only (not part of the submission). Failure analysis of a held-out evaluation (reads eval_pairs.parquet + eval_gt_outcomes.parquet)."""
 import sys
 sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
-import numpy as np
 import pandas as pd
 import pyarrow.parquet as pq
 from rapidfuzz import fuzz

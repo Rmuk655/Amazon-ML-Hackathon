@@ -278,7 +278,6 @@ def evaluate(df, pcol, gt, label):
 
 
 def stage_train(dev):
-    import json
     import pickle
     W = wdir(dev)
     df = read_parquet(W / "feats_train.parquet")

@@ -12,7 +12,6 @@ import csv
 import glob
 import os
 import re
-import sys
 import unicodedata
 from collections import Counter
 from functools import lru_cache

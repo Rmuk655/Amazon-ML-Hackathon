@@ -9,7 +9,6 @@ goes back into dataset/processed/.
 """
 import base64
 import json
-from pathlib import Path
 
 import config as C
 

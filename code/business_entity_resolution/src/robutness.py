@@ -8,7 +8,6 @@ Reuses features/model helpers from matching.py. Outputs CSVs to eda/.
 """
 import argparse
 import os
-import re
 
 import numpy as np
 import pandas as pd

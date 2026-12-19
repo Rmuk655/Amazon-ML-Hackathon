@@ -11,7 +11,6 @@ import numpy as np
 import pandas as pd
 from rapidfuzz import distance, fuzz, process
 
-from .common import log
 
 CHEAP = ["c_name", "c_addr", "c_comb", "c_pair", "r_name", "r_addr", "r_comb", "r_pair", "m_name", "m_addr",
          "m_comb", "m_pair",

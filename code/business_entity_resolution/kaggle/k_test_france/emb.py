@@ -1,7 +1,7 @@
 """Backup bi-encoder blocking for ONE (split, country): multilingual-e5-small, name + address, max 40 tokens,
 fp16 on both T4s; nearest neighbours by FAISS-GPU inner product (exact) if available, else torch matmul.
 Output: /kaggle/working/nn_<split>_<country>_S<n>.parquet (s1_id, cand_id, cos, rank)."""
-import glob, os, time, subprocess
+import glob, time, subprocess
 import numpy as np, pandas as pd, torch
 SPLIT, COUNTRY, K = "test", "france", 10
 t0 = time.time()

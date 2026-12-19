@@ -8,7 +8,6 @@ probability proportional to the fold's LightGBM gain importance (plus a floor so
 used), and uses extremely randomized splits. Different algorithm + different feature views = errors that
 differ from boosting, which is what makes blending worthwhile."""
 import numpy as np
-import pandas as pd
 
 ET_MEMBERS = 40
 ET_TREES_PER_MEMBER = 5
